@@ -1,6 +1,6 @@
 # Сборник гайдов по бомб-прыжкам в Ghost of Tsushima: Legends
 
-Автор: Makar71rus  
+Автор: [Makar71rus](https://youtube.com/@makar71rus?si=-TLUaKRATuMm5GLa)
 Дополнительные видео: [Vagabund_oO](https://youtube.com/@vagabund_oo?si=Xk6v1I17RfFAv5m7),[S-A-B-O91](https://youtube.com/@mr-sabo91?si=5P6dc0XpkioSSvYx)
 
 ---
