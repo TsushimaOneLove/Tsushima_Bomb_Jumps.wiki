@@ -1,4 +1,4 @@
-# Сборник гайдов по бомб-прыжкам в Ghost of Tsushima: Legends
+#  гайд по бомб-прыжкам в Ghost of Tsushima: Legends
 
 Автор: [Makar71rus](https://youtube.com/@makar71rus?si=-TLUaKRATuMm5GLa)
 
