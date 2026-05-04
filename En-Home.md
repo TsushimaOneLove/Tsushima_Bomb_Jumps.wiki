@@ -1,3 +1,4 @@
+## [Русский Язык](Home)
 # Guide to Bomb Jumps in Ghost of Tsushima: Legends
 
 Author: [Makar71rus](https://youtube.com/@makar71rus?si=-TLUaKRATuMm5GLa)
