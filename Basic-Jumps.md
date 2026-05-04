@@ -1,4 +1,4 @@
-## [Home](En_Home)
+## [Home](En-Home)
 # Black Powder Bomb Jump in Ghost of Tsushima: Legends
 
 The Black Powder Bomb jump is a movement glitch for raids, allowing you to reach high platforms or skip sections. The bomb is thrown at the spot you want to launch from, and the explosion propels the player into the air **without using ghost weapons** (kunai, etc.) **(no air control)**.
@@ -39,4 +39,4 @@ You can aim in two ways:
 ---
 
 **Conclusion:** For simple jumps, base blast radius is enough, but for difficult ones you need both modifications (+25% +25%). Without them, many jumps are simply impossible. Practice your timing — jump right after the throw — and you'll be able to reach places the developers never intended.
-## [Home](En_Home)
+## [Home](En-Home)
